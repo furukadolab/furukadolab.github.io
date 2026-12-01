@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-11-01T06:38:52+00:00",
+  "generated_at": "2026-12-01T16:29:47+00:00",
   "permalink": "80882191",
   "sync_status": "ok",
   "published_papers": [
+    {
+      "date": "2026-10",
+      "title": "Teaching Expected Value Through Minecraft Education: A Curriculum Design for Japanese High School Mathematics",
+      "venue": "Procedia Computer Science",
+      "authors": "Ryousuke Furukado, Sota Kono, Futa Yahiro, Goichi Hagiwara",
+      "url": "https://doi.org/10.1016/j.procs.2026.10.256"
+    },
     {
       "date": "2026-03",
       "title": "Oral GABA supplementation immediately improves standardized MOBA micro-performance and frontal EEG engagement in esports: a randomized, double-blind, crossover trial",
